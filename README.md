@@ -65,6 +65,16 @@
 ## Games
 
 <p align="center">
+  <a href="https://fartbubble.win">
+    <img src="https://raw.githubusercontent.com/bradflaugher/fartbubble/main/docs/gameplay.gif" width="100%" alt="FART BUBBLE gameplay: a ninja-bandana Sewer Pig climbs an endless parallax sewer shaft, puffing iridescent fart bubbles to trap sewer pests, bouncing on gas, chain-popping for combos, and toggling 4-shade Game Boy DMG green.">
+  </a>
+  <br>
+  <a href="https://github.com/bradflaugher/fartbubble"><b>fartbubble</b></a>
+  is an endless vertical Bubble-Bobble-style sewer climber starring a ninja Sewer Pig with Game Boy pixel art, Auto-Fart Beat Mode, and floating phone controls.
+  <a href="https://fartbubble.win">fartbubble.win</a>
+</p>
+
+<p align="center">
   <a href="https://sneakysneaky.win">
     <img src="https://raw.githubusercontent.com/bradflaugher/sneaky-sneaky/main/docs/gameplay.gif?v=47ed85c" width="100%" alt="Sneaky Sneaky gameplay: an anonymous all-black agent sneaking through HD-2D comic-book superyachts, midnight museums, and secret science labs with Ben-Day halftone lighting, brushed-steel HVAC ductwork, crouching behind cover, knocking to distract guards, and completing procedurally generated stealth missions.">
   </a>
