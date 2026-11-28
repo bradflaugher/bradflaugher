@@ -1,10 +1,4 @@
 <p align="center">
-  I build small models that run on your device, games with endless procedurally generated levels, software that collects zero data, and <a href="https://github.com/search?q=user%3Abradflaugher&type=repositories&s=updated&o=desc">more</a>.
-</p>
-
-## On device
-
-<p align="center">
   <a href="https://divid3.com">
     <picture>
       <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/bradflaugher/divid3/main/docs/routing-light.gif">
@@ -61,8 +55,6 @@
   is an Android launcher that learns which apps you open and when, on the phone.
   <a href="https://play.google.com/store/apps/details?id=com.bradflaugher.blauncher">Google Play</a>
 </p>
-
-## Games
 
 <p align="center">
   <a href="https://fartbubble.win">
