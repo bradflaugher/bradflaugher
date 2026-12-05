@@ -22,6 +22,26 @@
 </p>
 
 <p align="center">
+  <a href="https://wurstgame.win">
+    <img src="https://raw.githubusercontent.com/bradflaugher/wurst-game/main/docs/gameplay.gif" width="100%" alt="Wurst Game gameplay: a chunky 3D chef with an oversized toque and two-pronged BBQ fork rolling and sliding sausages across glowing charcoal grills and butter tiles on a floating island.">
+  </a>
+  <br>
+  <a href="https://github.com/bradflaugher/wurst-game"><b>wurst-game</b></a>
+  is an infinite 3D sausage-rolling and island grilling puzzle game with a butter-slide twist, daily challenges, and an exact solver in the browser.
+  <a href="https://wurstgame.win">wurstgame.win</a>
+</p>
+
+<p align="center">
+  <a href="https://shrewtrain.win">
+    <img src="https://raw.githubusercontent.com/bradflaugher/shrew-train/main/docs/gameplay.gif" width="100%" alt="Shrew Train gameplay: a cozy caravan of shrews holding onto each other's tails through a painterly moonlit forest, recruiting strays perched in saplings and climbing toward a hearth-lit hollow oak burrow.">
+  </a>
+  <br>
+  <a href="https://github.com/bradflaugher/shrew-train"><b>shrew-train</b></a>
+  is an infinite painterly nocturnal forest puzzle game where you recruit stray shrews into a growing caravan with cantilever gravity, mossy stones, and daily trails in the browser.
+  <a href="https://shrewtrain.win">shrewtrain.win</a>
+</p>
+
+<p align="center">
   <a href="https://lifeofgolf.win">
     <img src="https://raw.githubusercontent.com/bradflaugher/life-of-golf/main/docs/gameplay.gif" width="100%" alt="Life of Golf gameplay: an isometric 3D golf hole floating over a calm ivory backdrop, playing through a 4-stroke Championship hole with shot cards and an on-device neural caddie to sink Par.">
   </a>
@@ -62,7 +82,7 @@
   </a>
   <br>
   <a href="https://github.com/bradflaugher/fartbubble"><b>fartbubble</b></a>
-  is an endless vertical Bubble-Bobble-style sewer climber starring a ninja Sewer Pig with Game Boy pixel art, Auto-Fart Beat Mode, and floating phone controls.
+  is an endless vertical arcade bubble sewer climber starring a ninja Sewer Pig with Game Boy pixel art, Auto-Fart Beat Mode, and floating phone controls.
   <a href="https://fartbubble.win">fartbubble.win</a>
 </p>
 
