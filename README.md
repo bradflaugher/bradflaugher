@@ -23,7 +23,7 @@
 
 <p align="center">
   <a href="https://wurstgame.win">
-    <img src="https://raw.githubusercontent.com/bradflaugher/wurst-game/main/docs/gameplay.gif?v=oktoberfest2" width="100%" alt="Wurst Game gameplay: a chunky 3D chef in a Bavarian neckerchief rolling and sliding sausages across a brushed stainless-steel grill table in a sunny Munich meadow while tipsy lederhosen patrons and beer maids hold foamy steins.">
+    <img src="https://raw.githubusercontent.com/bradflaugher/wurst-game/main/docs/gameplay.gif?v=oktoberfest3" width="100%" alt="Wurst Game gameplay: a chunky 3D chef in a Bavarian neckerchief rolling and sliding seamless sausages across a brushed stainless-steel grill table in a sunny Munich meadow while free-standing tipsy lederhosen patrons and beer maids react in German.">
   </a>
   <br>
   <a href="https://github.com/bradflaugher/wurst-game"><b>wurst-game</b></a>
@@ -33,7 +33,7 @@
 
 <p align="center">
   <a href="https://shrewtrain.win">
-    <img src="https://raw.githubusercontent.com/bradflaugher/shrew-train/main/docs/gameplay.gif" width="100%" alt="Shrew Train gameplay: a cozy caravan of shrews holding onto each other's tails through a painterly moonlit forest, recruiting strays perched in saplings and climbing toward a hearth-lit hollow oak burrow.">
+    <img src="https://raw.githubusercontent.com/bradflaugher/shrew-train/main/docs/gameplay.gif?v=bridge" width="100%" alt="Shrew Train gameplay: a cozy caravan of shrews in a painterly moonlit forest where grounded anchor shrews brace over golden moss while boosting and locking paws into living acrobatic bridges toward a hearth-lit hollow oak burrow.">
   </a>
   <br>
   <a href="https://github.com/bradflaugher/shrew-train"><b>shrew-train</b></a>
