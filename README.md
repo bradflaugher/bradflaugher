@@ -33,7 +33,7 @@
 
 <p align="center">
   <a href="https://shrewtrain.win">
-    <img src="https://raw.githubusercontent.com/bradflaugher/shrew-train/main/docs/gameplay.gif?v=bridge" width="100%" alt="Shrew Train gameplay: a cozy caravan of shrews in a painterly moonlit forest where grounded anchor shrews brace over golden moss while boosting and locking paws into living acrobatic bridges toward a hearth-lit hollow oak burrow.">
+    <img src="https://raw.githubusercontent.com/bradflaugher/shrew-train/main/docs/gameplay.gif?v=tails" width="100%" alt="Shrew Train gameplay: a cozy caravan of shrews in a painterly moonlit forest where grounded anchor shrews brace with determined faces over golden moss while cantilevered shrews pull taut tails with wide worried expressions toward a hearth-lit hollow oak burrow.">
   </a>
   <br>
   <a href="https://github.com/bradflaugher/shrew-train"><b>shrew-train</b></a>
