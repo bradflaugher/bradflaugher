@@ -23,7 +23,7 @@
 
 <p align="center">
   <a href="https://wurstgame.win">
-    <img src="https://raw.githubusercontent.com/bradflaugher/wurst-game/main/docs/gameplay.gif?v=oktoberfest" width="100%" alt="Wurst Game gameplay: a chunky 3D chef in a Bavarian neckerchief rolling and sliding sausages across a brushed stainless-steel grill table in a sunny Munich meadow while tipsy lederhosen patrons and beer maids hold foamy steins.">
+    <img src="https://raw.githubusercontent.com/bradflaugher/wurst-game/main/docs/gameplay.gif?v=oktoberfest2" width="100%" alt="Wurst Game gameplay: a chunky 3D chef in a Bavarian neckerchief rolling and sliding sausages across a brushed stainless-steel grill table in a sunny Munich meadow while tipsy lederhosen patrons and beer maids hold foamy steins.">
   </a>
   <br>
   <a href="https://github.com/bradflaugher/wurst-game"><b>wurst-game</b></a>
