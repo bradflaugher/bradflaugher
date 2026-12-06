@@ -23,11 +23,11 @@
 
 <p align="center">
   <a href="https://wurstgame.win">
-    <img src="https://raw.githubusercontent.com/bradflaugher/wurst-game/main/docs/gameplay.gif" width="100%" alt="Wurst Game gameplay: a chunky 3D chef with an oversized toque and two-pronged BBQ fork rolling and sliding sausages across glowing charcoal grills and butter tiles on a floating island.">
+    <img src="https://raw.githubusercontent.com/bradflaugher/wurst-game/main/docs/gameplay.gif?v=oktoberfest" width="100%" alt="Wurst Game gameplay: a chunky 3D chef in a Bavarian neckerchief rolling and sliding sausages across a brushed stainless-steel grill table in a sunny Munich meadow while tipsy lederhosen patrons and beer maids hold foamy steins.">
   </a>
   <br>
   <a href="https://github.com/bradflaugher/wurst-game"><b>wurst-game</b></a>
-  is an infinite 3D sausage-rolling and island grilling puzzle game with a butter-slide twist, daily challenges, and an exact solver in the browser.
+  is an infinite 3D Bavarian Oktoberfest grilling puzzle with three wurst sizes, hot grills, butter slides, stubborn beer-hall patrons, and an exact solver in the browser.
   <a href="https://wurstgame.win">wurstgame.win</a>
 </p>
 
