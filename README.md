@@ -1,4 +1,14 @@
 <p align="center">
+  <a href="https://bradflaugher.com">
+    <img src="assets/bradflaugher-com.webp" width="100%" alt="bradflaugher.com: a maximalist comic-book gallery featuring an interactive 9-game browser arcade cabinet, divid3 search prism, GitHub Code HQ, bf-12c RPN financial calculator, and ClubLocker tennis court.">
+  </a>
+  <br>
+  <a href="https://github.com/bradflaugher/bradflaugher.com"><b>bradflaugher.com</b></a>
+  is a self-contained comic-book gallery of my browser games arcade, divid3, bf-12c, GitHub, and ClubLocker.
+  <a href="https://bradflaugher.com">bradflaugher.com</a>
+</p>
+
+<p align="center">
   <a href="https://divid3.com">
     <picture>
       <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/bradflaugher/divid3/main/docs/routing-light.gif">
